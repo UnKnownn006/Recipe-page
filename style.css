@@ -1,0 +1,89 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f3e5d8;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background-color: #fff;
+  border-radius: 12px;
+  max-width: 600px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.header-img {
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  padding: 30px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.prep-time {
+  background-color: #fff7fc;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin: 25px 0;
+}
+
+.content > h2 {
+    color: #824530;
+}
+
+.prep-time h3 {
+  color: #9b004e;
+  margin-bottom: 10px;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+.ingredients li, .instructions li {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.instructions li strong {
+  color: #9b004e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+table td:first-child {
+  color: #666;
+}
+
+table td:last-child {
+  font-weight: bold;
+  color: #9b004e;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #555;
+}
